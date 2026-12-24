@@ -1,0 +1,2215 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nX-Domain: georg-kloster-connect-hub\n"
+
+#: includes/class-connector.php
+msgid "A bot token is required. Each form uses only its own private Chat ID for contact messages; the old global Chat ID is not used. Public posts and schedule messages go to people who pressed Start in the bot."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Facebook settings were saved, but sending remains off. Check the Page access token and enter the numeric Facebook Page ID. A blank token field keeps the saved token."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Settings were saved, but sending remains off. Check the token, destination ID and required settings. A blank token field keeps the saved token."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "VK settings were saved, but sending remains off. Check the community access token and enter the community ID with a minus sign. A blank token field keeps the saved token."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "A command button returns its configured answer in the subscriber’s selected language. A website link opens the URL directly in Telegram. A Mini App button needs an HTTPS URL and opens the app inside Telegram in private chats."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "A field cannot contain markup only."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "A reply can have up to 10 buttons."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "API version from your application"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Accept incoming form messages"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Accept messages"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-request-mail-log.php
+msgid "Accepted by WordPress; the transport result is unknown."
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Accepted by service"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Accepted by transport"
+msgstr ""
+
+#: includes/class-forms.php includes/class-hub-settings.php includes/class-publication-rules.php includes/class-publications.php
+msgid "Access denied."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Action"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Active subscribers"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Add a Form block and select a form, or insert a Shortcode block with one of these examples. Copy the form ID from the Forms table. A form must be enabled, and incoming messages must be enabled in Settings."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Add a button"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Add buttons below this reply. Each button can run another bot command or reply, open a website link, or launch a Mini App inside Telegram. Mini App buttons require an HTTPS URL and work in private chats. Enter labels in the active WPML languages. Telegram displays up to 10 buttons, two per row."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Add command or responder"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Add form"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Add or edit a rule"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "All categories"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "All channels"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "All forms"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "All results"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Allow sending to the external service"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "An HTTPS site address is required to receive Telegram replies."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Answered"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Anyone who presses Start is subscribed to news and schedule announcements. /stop removes their Chat ID from the active subscriber list. The bot sends only to users who initiated the chat."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Application public key"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Application secret (leave empty to keep)"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Apply"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Ask a communication settings administrator to manage automatic publication rules."
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Assigned Message-ID"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Assigned staff member"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Attempt #%d"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Attempt ID"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Attempt started, no result received"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Automatic publication rules"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Available bot commands:"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Awaiting reply"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Back to commands"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Back to forms"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot action"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot command not found."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot command or responder deleted."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot command type is invalid."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot commands"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bot commands and replies"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Bottom keyboard"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Built-in command"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Bulk actions"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Button label"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Button label or exact text phrase (any language or emoji)"
+msgstr ""
+
+#: includes/class-publications.php includes/class-telegram-bot.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-publications.php includes/class-telegram-bot.php
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Category"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Changes saved."
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-publications.php
+msgid "Channel"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Channel / recipient"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Channels"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Check the command name or phrase, its translation, and the reply type before saving."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Check the original channel, source post and active rule before retrying."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Check the remote account and confirm that no post was published before retrying."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Check the remote account before retrying"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Check the required fields and text length."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Check the token, identifiers and API settings. The connection was not saved."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Choose a JPEG image"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Choose a channel. If scheduling failed, check WordPress Cron."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Choose a future reminder date and time."
+msgstr ""
+
+#: includes/class-admin.php includes/class-forms.php
+msgid "Choose a staff member who can view and reply to messages."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Choose a valid reminder date."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Choose an action for the selected messages."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Choose an action:"
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Choose an existing category."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Choose images or videos"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Choose message language"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Choose the language for messages:"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Church calendar data is not available right now."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Closed"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command or phrase"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command or reply"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command saved and the Telegram command menu was updated."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command saved, but Telegram could not update its command menu. Check the connection and try again."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command saved. Connect Telegram to publish its command menu."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command settings"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command type"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Command word without the slash"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Commemorations of the day"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Compatible alias for the same form shortcode. Existing pages can keep using it."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Completed"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Completed with issues"
+msgstr ""
+
+#: includes/class-publication-rules.php includes/class-publications.php
+msgid "Configure and enable each selected channel first."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Configure channel"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Configure the connection and explicitly enable sending."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Confirm deletion."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Confirm permanent deletion"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Confirm permanent deletion."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Connect / check Telegram bot webhook"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Connect Hub"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Contact us"
+msgstr ""
+
+#: includes/class-request-privacy.php
+msgid "Conversation / note"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Correct the connection first."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Could not save the publication rule."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Could not schedule publication."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Could not schedule publication. Check WordPress Cron."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Custom question subject"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Date (for a one-time reminder)"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Date received"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Day (for weekly messages)"
+msgstr ""
+
+#: georg-kloster-connect-hub.php
+msgid "Deactivate Parish Social to use Connect Hub. Your saved data will be retained."
+msgstr ""
+
+#: includes/class-forms.php includes/class-request-admin.php
+msgid "Default form"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-telegram-bot.php
+msgid "Delete"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Delete application secret"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Delete saved reCAPTCHA secret key"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Delete selected"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Delete this command or responder?"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Delete token"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Deleted messages: %d."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Describe your question…"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Description"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Description in the Telegram command menu"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Detailed setup: where to click and find the required details"
+msgstr ""
+
+#: includes/class-forms.php includes/class-telegram-bot.php
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Each form has its own topics, text, recipient and enabled state. Channel credentials are configured in their respective sections."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Each form sends contact messages to its own chat; replies are recorded under the selected staff member. The bot token and webhook are shared. Enable Telegram in Settings, and enable complete-message replies there if staff need to answer in Telegram."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Each form’s Telegram Chat ID determines which responsible person receives the contact message. Use Reply on the bot’s message: the site saves the reply and sends a formatted email to the visitor. Internal notes are not transmitted. Public posts and schedule broadcasts do not use these form Chat IDs."
+msgstr ""
+
+#: includes/class-forms.php includes/class-telegram-bot.php
+msgid "Edit"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Edit bot command"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Edit each command on its own WordPress screen. Available languages come from WPML; translations are entered separately for each active site language."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Edit form"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-request-privacy.php includes/class-telegram-requests.php
+msgid "Email"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Email delivery attempts"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Email prepared"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Email reply"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Enable Telegram broadcasts or complete-message form replies before connecting the bot."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Enable Telegram broadcasts or configure complete-message replies with a permitted staff member."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Enable Telegram subscriber broadcasts before selecting Telegram."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Enable Telegram subscriber broadcasts on the Telegram settings tab before selecting it for publications."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Enable automatic sending for this rule"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Enable bot subscriptions and broadcasts to people who pressed Start"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Enable contact notifications and select a staff member with reply permissions."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Enable sending and notifications about new messages."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Enable this command"
+msgstr ""
+
+#: includes/class-forms.php includes/class-publication-rules-admin.php includes/class-telegram-bot.php
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Enter Telegram reminder text for every active WPML language before enabling this rule."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Enter a form name."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Enter a message for each active WPML language. Subscribers without a matching translation are skipped and counted in the delivery status."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Enter a message of up to 900 characters and a valid schedule."
+msgstr ""
+
+#: includes/class-admin.php includes/class-forms.php
+msgid "Enter a positive numeric Telegram Chat ID for this form."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Enter a public HTTP or HTTPS link."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Enter a reply of an allowed length."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Enter a rule name and choose at least one channel."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Enter a valid notification email."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Enter the bot token. The connection was not saved."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Enter your name"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Enter your own subject."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Enter your question subject"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-request-mail-log.php
+msgid "Error code"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Every day"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Every week"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Exact text phrase"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Exception code"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Exception type"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Facebook"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Facebook Page ID"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-publications.php
+msgid "Failed"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Fields marked with an asterisk are required."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Fill in all fields and enter a valid email address."
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Filter"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Finished (UTC)"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "First page"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "For Instagram, each new post must have a public HTTPS JPEG featured image."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "For another subject, enter your own title in the field below."
+msgstr ""
+
+#: assets/blocks.js includes/class-blocks.php includes/class-request-admin.php
+msgid "Form"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Form could not be saved."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Form name"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Form not found."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Form saved."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Form title"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Formatted text (Telegram HTML)"
+msgstr ""
+
+#: includes/class-admin.php includes/class-forms.php
+msgid "Forms"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Full schedule"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "General"
+msgstr ""
+
+#: georg-kloster-connect-hub.php
+msgid "Georg-Kloster Connect Hub"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "German"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Google Privacy Policy"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Google Terms of Service"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Google reCAPTCHA v3 — spam protection"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "HTTP response: %d"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "I checked the account: no post was published"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "I confirm permanent deletion of the message and conversation"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "I consent to processing my data to receive a reply to this message."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Icon of the day"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Image (required for Instagram; public HTTPS JPEG)"
+msgstr ""
+
+#: includes/class-request-mail.php includes/class-request-media.php includes/class-request-privacy.php
+msgid "Image from Telegram"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Images and videos"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "In progress"
+msgstr ""
+
+#: includes/class-request-privacy.php
+msgid "Incoming message"
+msgstr ""
+
+#: includes/class-request-privacy.php
+msgid "Incoming messages"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Incoming messages are disabled."
+msgstr ""
+
+#: georg-kloster-connect-hub.php
+msgid "Independent forms, messages and publications across communication channels."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Instagram"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Instagram account ID"
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Instagram requires a public HTTPS JPEG from the media library."
+msgstr ""
+
+#: includes/class-publications.php includes/class-social-providers.php
+msgid "Instagram requires a public JPEG featured image."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Insufficient permissions to reply."
+msgstr ""
+
+#: includes/class-connector.php includes/class-outgoing-log.php includes/class-request-admin.php includes/class-request-media.php includes/class-requests.php includes/class-telegram-bot.php includes/class-telegram-request-settings.php includes/class-telegram-requests.php
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Internal note"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Internal note (do not send to the visitor)"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Introduction"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Invalid field."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Invalid publication action."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php includes/class-publication-rules.php
+msgid "Invalid publication rule."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Invalid reply."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Invalid status."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Keep closed messages for days"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Kind"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Language"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Last interaction"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Link (optional)"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Mail transport"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Manage bot commands and replies"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Menu button"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Menu buttons for this reply"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-telegram-bot.php includes/class-telegram-requests.php
+msgid "Message"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Message #%1$d · reply #%2$d · attempt %3$d"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Message buttons"
+msgstr ""
+
+#: includes/class-telegram-requests.php
+msgid "Message date"
+msgstr ""
+
+#: includes/class-admin.php includes/class-outgoing-log.php
+msgid "Message delivery log"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Message log"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-requests.php
+msgid "Message not found."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Message or reminder text for other selected channels"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-telegram-requests.php
+msgid "Message status"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-request-privacy.php includes/class-telegram-requests.php
+msgid "Message subject"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Message text"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Messages"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Messages and replies in Telegram"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Messages could not be deleted. Please try again."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Minimum reCAPTCHA score (0.1–0.9)"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Native commands require a Latin command word. Bottom keyboard buttons send their localized label as text. Message buttons are available in the bot menu and can also be attached to individual replies below."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Needs attention"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "New"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "New WordPress posts"
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "New contact message"
+msgstr ""
+
+#: includes/class-telegram-requests.php
+msgid "New incoming message"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "New message. Open the private parish dashboard."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "News post"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Next"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Next:"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "No additional commands or responders yet."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "No broadcasts have been sent yet."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "No forms found."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "No messages match the selected filters."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "No messages yet."
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "No outgoing messages match these filters."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "No rules yet. Add a rule below; automatic sending is off by default."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "No scheduled delivery"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "No service is scheduled for today."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "No services are scheduled for this period."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "No subscribers at send time"
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Not queued. Check the connection, required image and WordPress Cron:"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Not saved"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Not sent"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Notification email"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Notify about new messages"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Notify subscribers about changes to the published schedule"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "OK"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "OK group ID"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Once"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Only JPEG or PNG images and MP4 videos can be sent."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Open a Mini App inside Telegram"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Open a bot command or reply"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Open a website link"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Open the bot menu"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Optional title, intro and submit parameters override only the displayed heading, introduction and button label. They do not change saved form settings, topics or recipients."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Other subject"
+msgstr ""
+
+#: includes/class-request-privacy.php
+msgid "Outgoing delivery log"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Page"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Page or news post to show"
+msgstr ""
+
+#: includes/class-request-privacy.php
+msgid "Parish messages"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Parish schedule"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-request-mail-log.php
+msgid "Passed to the mail system. Inbox delivery is not confirmed."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Paused"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Photo"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Plain text"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Post"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Press /start first to subscribe and use the bot commands."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Previous"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Private numeric Telegram Chat ID (leave empty to disable Telegram notifications for this form)"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-publications.php
+msgid "Processing"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Protect public forms from automated submissions. Enter the site key and secret key from your reCAPTCHA v3 registration. The secret is never displayed after saving."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Public Telegram bot and subscriber broadcasts"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Publication history"
+msgstr ""
+
+#: includes/class-publication-rules.php includes/class-publications.php
+msgid "Publication is busy. Try again shortly."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Publication or reminder"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Publication rule removed. History was retained."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Publication rule saved."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Publication submitted. Delivery status appears below."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Publication updated."
+msgstr ""
+
+#: includes/class-admin.php includes/class-publications.php
+msgid "Publications"
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Question subject"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Queued"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Read the news"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Recent broadcast status"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Recipients"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Refresh Telegram profile"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Remove button"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Remove image"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Remove rule"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Remove subscriber"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Repeat"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Reply or note"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Reply text"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Reply text and translations"
+msgstr ""
+
+#: includes/class-request-mail.php includes/class-requests.php
+msgid "Reply to message:"
+msgstr ""
+
+#: includes/class-request-mail.php
+msgid "Reply to your message"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Reply type"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Reset filter"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Result"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Result uncertain"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Result uncertain; check the destination account."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Retry"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Retry failed recipients"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Retry the last delivery after correcting the settings"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Retry this reply after correcting the mail configuration"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Rule"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Rule name"
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Rule not found or rule limit reached."
+msgstr ""
+
+#: includes/class-publication-rules.php
+msgid "Rule paused: its owner no longer has publication and settings permissions."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Russian"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "SMTP code"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "SMTP response: %d"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Save"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Save Telegram replies on behalf of this staff member (empty uses the shared staff setting)"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Save and send reply"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Save command"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Save replies on behalf of this staff member"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Save rule"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Save settings first, then connect the bot. This one webhook receives both bot commands (/start, /stop, /today and /week) and replies to form messages. Connecting it moves this bot’s incoming-message webhook to this site; the previous application will stop receiving messages."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Save the connection first."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Saved; enter a new key only to replace it"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Schedule and status"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Schedule for this week"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Schedule for today"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Schedule period"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Schedule updated:"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Scheduled messages and reminders"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Select a command or reply"
+msgstr ""
+
+#: assets/blocks.js
+msgid "Select a form"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Select a published WordPress post."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Select a published item"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Select a published item that matches the selected reply type."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Select a staff member"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Select a staff member with permission to view and reply to messages."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Select a subject"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Select all messages"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Select at least one message to delete."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Select images and videos"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Select message: %s"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Select up to 10 JPEG or PNG photos and MP4 videos from the Media Library. Telegram fetches them from their public URLs; URL limits are 5 MB per photo and 20 MB per video."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Send complete messages and receive replies in each form’s private chat"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Send message"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Send subscribers a daily schedule digest"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Send the complete message to Telegram"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Send the configured reply"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Send the title, excerpt and link when a post is first published, including scheduled WordPress posts. Existing posts and later edits are not sent."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Send this published post to the service"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Send to channels"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Sender"
+msgstr ""
+
+#: includes/class-request-privacy.php includes/class-telegram-requests.php
+msgid "Sender name"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-telegram-bot.php
+msgid "Sending"
+msgstr ""
+
+#: includes/class-request-admin.php includes/class-request-mail-log.php
+msgid "Sending error"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Sent"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Service message ID"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Services"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Services and commemorations of the day"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Services later this week"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Services this week"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Set what to send, when and to which channels. Channel connections alone do not enable automatic publications."
+msgstr ""
+
+#: includes/class-admin.php includes/class-hub-settings.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Settings are complete; a successful live delivery has not been confirmed yet."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Settings changed during the check. Reconnect the bot webhook."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Shared staff member from Telegram settings"
+msgstr ""
+
+#: includes/class-blocks.php includes/class-forms.php
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Shortcodes and blocks"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Show"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Show bot commands"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Show more details"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Show sent content"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Show the selected form. Replace 123 with its ID; id=\"0\" or an omitted id uses the default form."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Slash command"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Some changes could not be applied. Check permissions and fields."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Some recipients still need attention. Retry them here; deliveries are not scheduled in the background."
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Source message #%d"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Stages:"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Started"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Started (UTC)"
+msgstr ""
+
+#: includes/class-forms.php includes/class-publications.php includes/class-telegram-bot.php
+msgid "Status"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Subscribe to monastery news"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Subscribed"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Subscribers can use /today, /week and /lang. Daily digests include the parish services and the calendar day’s main commemorations when the connected calendar is available."
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Suggested topics (one per line)"
+msgstr ""
+
+#: includes/class-outgoing-log.php includes/class-publications.php
+msgid "Telegram"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram HTML"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram bot"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram bot subscribers"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Telegram bot subscribers and delivery status"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "Telegram chat and responsible person for this form"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram command"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram command menu"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Telegram did not confirm incoming replies."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Telegram did not confirm the bot identity."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "Telegram did not confirm the connection. Check the bot token and service availability."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Telegram sending is disabled or the connection is incomplete. Retry after correcting the settings."
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Telegram text by subscriber language"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Text"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Text reply"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "The Telegram subscription service is currently disabled. Please try again later."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "The assigned staff member does not have the required permissions."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "The bot sends the translated title, a short excerpt and a link to the selected item."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "The bot token format is invalid. Copy the token from BotFather. The connection was not saved."
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "The email was handled by a WordPress interceptor; the actual transport was not recorded."
+msgstr ""
+
+#: includes/class-request-media.php
+msgid "The image was not sent. Photos and static stickers up to 4 MB are supported. Videos and animated stickers are not supported."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "The job is unavailable or the recipient has changed. Create a new publication."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "The last delivery failed. HTTP code:"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "The last delivery was accepted by the service."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "The message language has been saved."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "The old global Chat ID is not used for form routing. News and schedule announcements are sent to active bot subscribers; each form uses only its own responsible person’s Chat ID. A person must open the bot and press Start first. /stop removes the subscription."
+msgstr ""
+
+#: includes/class-social-providers.php
+msgid "The remote API did not confirm publication. Check permissions, credentials and account limits."
+msgstr ""
+
+#: includes/class-requests.php includes/class-telegram-requests.php
+msgid "The reply was not saved."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "The security check could not be completed. Please try again."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "The service schedule has changed"
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "The shared bot webhook is connected."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "The shared bot webhook is connected. Subscriber commands and enabled form replies are being received here."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "The shared bot webhook is not connected yet. Press the button after saving the bot settings."
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "The technical log is kept for 30 days. Transport acceptance does not confirm inbox delivery."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "There are no active subscribers."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "There are no messages on this page."
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "There is no technical log for this reply. Past delivery attempts cannot be reconstructed retroactively."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "These language options follow the active languages configured in WPML. Use the WordPress visual editor for Telegram formatting; unsupported HTML is removed, and lists are converted to bullet lines. The {schedule} code inserts the generated schedule into a reply."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "This is the Meta Graph API version used in request URLs, not a key or plugin version. Copy a supported version from Graph API Explorer, for example vNN.N."
+msgstr ""
+
+#: includes/class-connector.php
+msgid "This is the VK API method version, not a token. Copy it from the method documentation, for example 5.199, without a v prefix."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "This page or news item is no longer available."
+msgstr ""
+
+#: includes/class-publications.php
+msgid "This publication cannot be changed."
+msgstr ""
+
+#: includes/class-requests.php
+msgid "This reply cannot be resent."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "This site uses Google reCAPTCHA v3 to assess whether public form submissions are automated. Google receives browser interaction data and the reCAPTCHA response token; the server sends the token to Google for verification without forwarding the visitor IP address."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "This week"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Time"
+msgstr ""
+
+#: includes/class-outgoing-log.php
+msgid "Time (site timezone)"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Time in the WordPress time zone"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Timezone:"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "To find this form’s Chat ID, the responsible person opens your bot and presses Start, then opens"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Today"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Today’s services and commemorations"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "Token (leave empty to keep the existing token)"
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Total messages: %d"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Transport"
+msgstr ""
+
+#: includes/class-request-mail-log.php
+msgid "Transport prepared"
+msgstr ""
+
+#: includes/class-telegram-requests.php
+msgid "Try again later."
+msgstr ""
+
+#: includes/class-request-admin.php
+msgid "Unassigned"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Unsubscribe"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Unsubscribe from messages"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Untranslated phrase"
+msgstr ""
+
+#: includes/class-social-providers.php
+msgid "Use a VK token with wall publication permission. Enter a negative community ID to publish as the community, or a positive user ID. Enter the API version from your application, for example 5.199."
+msgstr ""
+
+#: includes/class-social-providers.php
+msgid "Use a professional Instagram account linked to a Facebook Page and a token with instagram_basic and instagram_content_publish permissions. A public HTTPS JPEG featured image is required. The container is processed in the background before publication."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Use a short English command word, for example prayer. Telegram displays it as /prayer."
+msgstr ""
+
+#: includes/class-social-providers.php
+msgid "Use an OK application with GROUP_CONTENT permission, an access token, application public key and application secret. Only publication to the configured group is enabled."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Use selected media"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-publications.php
+msgid "VK"
+msgstr ""
+
+#: includes/class-connector.php
+msgid "VK community ID (include the minus sign)"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Video"
+msgstr ""
+
+#: includes/class-request-mail.php
+msgid "Visit the website"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Website URL or Mini App HTTPS URL"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "What should the bot send?"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "What to send"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "When hidden from Telegram command lists, /start and /stop still work when entered directly so subscribers can manage their subscription."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "When pressed"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "Where to display this command"
+msgstr ""
+
+#: includes/class-publication-rules-admin.php
+msgid "WordPress Cron runs on site visits or the server scheduler. Late runs send once, without repeating every missed interval. Editing or pausing a rule cancels its pending deliveries."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "WordPress could not schedule this delivery. Retry it or check that WordPress Cron is running."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "WordPress news post"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "WordPress page"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "You are subscribed to monastery news and announcements. New posts and schedule updates will appear here. Use /menu to open bot commands; press /stop to unsubscribe."
+msgstr ""
+
+#: includes/class-telegram-request-settings.php
+msgid "You can reply to a bot message multiple times: each reply is saved separately and immediately passed to PHP mail. Captioned photos and static stickers are included in the email. Visitor replies by email are not received automatically yet."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "You can select up to 10 media files."
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "You have unsubscribed. The bot will no longer send you broadcasts. Press /start to subscribe again."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Your email"
+msgstr ""
+
+#: includes/class-request-mail.php
+msgid "Your message"
+msgstr ""
+
+#: includes/class-requests.php
+msgid "Your message could not be saved. Try again later."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Your message has been received. A reply will be sent by email."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Your message was not sent. Check the fields or try again later."
+msgstr ""
+
+#: includes/class-request-form.php
+msgid "Your name"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "and copies their numeric ID. They must start your bot first or it cannot message them. Enter a separate private Chat ID for each form. Groups and public channels do not support private replies. Find the bot token and connection instructions under"
+msgstr ""
+
+#: includes/class-forms.php
+msgid "create a bot with"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "failed"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "reCAPTCHA is configured. Both keys are saved; the secret key is hidden."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "reCAPTCHA is not configured. Enter both keys and save settings."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "reCAPTCHA secret key (leave empty to keep the saved key)"
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "reCAPTCHA setup is incomplete. Both keys are required."
+msgstr ""
+
+#: includes/class-hub-settings.php
+msgid "reCAPTCHA site key"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "sent"
+msgstr ""
+
+#: includes/class-telegram-bot.php
+msgid "skipped"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Facebook Page connected. Its Page token was saved."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Check the Meta App ID, App Secret and Facebook Page ID, then try again."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Facebook authorization was cancelled or expired. Start the connection again."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Meta could not complete authorization. Check the app settings and try again."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Meta did not return a token for this Page. Check its ID and the permissions granted to the app."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Meta did not confirm a long-lived Page token. Check the app and Page permissions, then connect again."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Connect Facebook Page"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Sign in to Facebook to obtain a long-lived Page token. Meta may require app review and can revoke access later."
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "In Facebook Login settings, add this exact OAuth redirect URL:"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Meta App ID"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Meta App Secret"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Connect with Facebook"
+msgstr ""
+
+#: includes/class-facebook-connect.php
+msgid "Facebook connection requires HTTPS for the WordPress admin."
+msgstr ""
+
+msgid "Meta for Developers"
+msgstr ""
+
+msgid "Open your app. Under App settings → Basic, find the App ID and App Secret."
+msgstr ""
+
+msgid "In Facebook Login → Settings, add this address to Valid OAuth Redirect URIs:"
+msgstr ""
+
+msgid "Enter the Page ID and app details below, then connect and approve access in Facebook."
+msgstr ""
+
+msgid "Meta may require app review and can revoke access later."
+msgstr ""
+
+msgid "Use a Page token manually"
+msgstr ""
+
+msgid "Instagram is still processing the image. Retry this publication later."
+msgstr ""
+
+msgid "Select at least one channel and try again."
+msgstr ""
+
+msgid "Subscriber"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "All languages"
+msgstr ""
+
+msgid "Refresh profile"
+msgstr ""
+
+msgid "Remove this subscriber?"
+msgstr ""
+
+msgid "Search subscribers"
+msgstr ""
+
+msgid "Message sent to Telegram."
+msgstr ""
+
+msgid "The message could not be sent. Check the subscriber and Telegram settings, then try again."
+msgstr ""
+
+msgid "Select image"
+msgstr ""
+
+msgid "Use image"
+msgstr ""
+
+msgid "Choose a JPEG or PNG image."
+msgstr ""
+
+msgid "No results found."
+msgstr ""
+
+msgid "Search failed. Please try again."
+msgstr ""
+
+msgid "Find a post or page"
+msgstr ""
+
+msgid "Attach a post or page"
+msgstr ""
+
+msgid "The image was sent, but the text could not be sent. Check the conversation before trying again."
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Orthodox calendar"
+msgstr ""
+
+msgid "Daily calendar summary"
+msgstr ""
+
+msgid "Services today"
+msgstr ""
+
+msgid "Scripture readings of the day"
+msgstr ""
+
+msgid "Choose calendar content and a valid recurring schedule."
+msgstr ""
+
+msgid "Instagram needs a calendar item with an icon."
+msgstr ""
+
+msgid "The content is taken automatically from the connected Bible Desktop calendar and the parish schedule at the moment of publication."
+msgstr ""
+
+msgid "Calendar content"
+msgstr ""
+
+msgid "The icon is attached for the daily summary and the icon of the day whenever the calendar provides one. Facebook publishes it as a photo; other channels use the format their API supports."
+msgstr ""

@@ -1,0 +1,1690 @@
+msgid "Bot action"
+msgstr "Действие бота"
+
+msgid "Bottom keyboard"
+msgstr "Нижняя клавиатура"
+
+msgid "Button label or exact text phrase (any language or emoji)"
+msgstr "Подпись кнопки или точная фраза (любой язык и эмодзи)"
+
+msgid "Last interaction"
+msgstr "Последнее взаимодействие"
+
+msgid "Message buttons"
+msgstr "Кнопки сообщения"
+
+msgid "Native commands require a Latin command word. Bottom keyboard buttons send their localized label as text. Message buttons are available in the bot menu and can also be attached to individual replies below."
+msgstr "Для нативного меню нужен латинский идентификатор. Нижняя клавиатура отправляет текст подписи на выбранном языке. Кнопки сообщений доступны в меню бота и в отдельных ответах."
+
+msgid "Refresh Telegram profile"
+msgstr "Обновить профиль Telegram"
+
+msgid "Send the configured reply"
+msgstr "Отправить настроенный ответ"
+
+msgid "Subscribe"
+msgstr "Подписать"
+
+msgid "Telegram command menu"
+msgstr "Нативное меню команд Telegram"
+
+msgid "Unsubscribe"
+msgstr "Отписать"
+
+msgid "Where to display this command"
+msgstr "Где показывать команду"
+
+msgid ""
+msgstr "Project-Id-Version: Georg-Kloster Connect Hub 0.4.10\nLanguage: ru_RU\nContent-Type: text/plain; charset=UTF-8\nMIME-Version: 1.0\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "A bot token is required. Each form uses only its own private Chat ID for contact messages; the old global Chat ID is not used. Public posts and schedule messages go to people who pressed Start in the bot."
+msgstr "Для работы нужен токен бота. Каждая форма отправляет уведомления только в свой личный чат; общий старый Chat ID не используется. Публикации и сообщения о расписании получают те, кто нажал Start в боте."
+
+msgid "Facebook settings were saved, but sending remains off. Check the Page access token and enter the numeric Facebook Page ID. A blank token field keeps the saved token."
+msgstr "Настройки Facebook сохранены, но отправка отключена. Проверьте ключ доступа страницы и укажите её числовой ID. Если токен уже сохранён, поле можно оставить пустым."
+
+msgid "Settings were saved, but sending remains off. Check the token, destination ID and required settings. A blank token field keeps the saved token."
+msgstr "Настройки сохранены, но отправка отключена. Проверьте токен, ID получателя и обязательные параметры. Если токен уже сохранён, поле можно оставить пустым."
+
+msgid "VK settings were saved, but sending remains off. Check the community access token and enter the community ID with a minus sign. A blank token field keeps the saved token."
+msgstr "Настройки VK сохранены, но отправка отключена. Проверьте ключ доступа сообщества и укажите ID сообщества со знаком минус. Если токен уже сохранён, поле можно оставить пустым."
+
+msgid "A field cannot contain markup only."
+msgstr "Поле не может состоять только из разметки."
+
+msgid "API version from your application"
+msgstr "Версия API из настроек приложения"
+
+msgid "Accept incoming form messages"
+msgstr "Принимать сообщения из форм"
+
+msgid "Accept messages"
+msgstr "Принимать сообщения"
+
+msgid "Accepted by WordPress; the transport result is unknown."
+msgstr "Принято WordPress; результат транспорта неизвестен."
+
+msgid "Accepted by service"
+msgstr "Принято сервисом"
+
+msgid "Accepted by transport"
+msgstr "Принято транспортом"
+
+msgid "Access denied."
+msgstr "Доступ запрещён."
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Active subscribers"
+msgstr "Активные подписчики"
+
+msgid "Add a Form block and select a form, or insert a Shortcode block with one of these examples. Copy the form ID from the Forms table. A form must be enabled, and incoming messages must be enabled in Settings."
+msgstr "Добавьте блок «Форма» и выберите форму или вставьте один из примеров в блок «Шорткод». Идентификатор формы указан в таблице раздела «Формы». Форма должна быть включена; приём сообщений также должен быть включён в настройках."
+
+msgid "Add command or responder"
+msgstr "Добавить команду или автоответ"
+
+msgid "Add form"
+msgstr "Добавить форму"
+
+msgid "Add or edit a rule"
+msgstr "Добавить или изменить правило"
+
+msgid "All categories"
+msgstr "Все рубрики"
+
+msgid "All channels"
+msgstr "Все каналы"
+
+msgid "All forms"
+msgstr "Все формы"
+
+msgid "All results"
+msgstr "Все результаты"
+
+msgid "All statuses"
+msgstr "Все статусы"
+
+msgid "Allow sending to the external service"
+msgstr "Разрешить отправки во внешний сервис"
+
+msgid "An HTTPS site address is required to receive Telegram replies."
+msgstr "Для приёма ответов Telegram нужен адрес сайта с HTTPS."
+
+msgid "Answered"
+msgstr "Отвечено"
+
+msgid "Anyone who presses Start is subscribed to news and schedule announcements. /stop removes their Chat ID from the active subscriber list. The bot sends only to users who initiated the chat."
+msgstr "Нажавший Start подписывается на новости и сообщения о расписании. Команда /stop удаляет его Chat ID из списка активных подписчиков. Бот пишет только пользователям, которые сами начали с ним чат."
+
+msgid "Application public key"
+msgstr "Публичный ключ приложения"
+
+msgid "Application secret (leave empty to keep)"
+msgstr "Секрет приложения (пусто — сохранить прежний)"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Ask a communication settings administrator to manage automatic publication rules."
+msgstr "Управлять автоматическими публикациями может сотрудник с правами настройки коммуникаций."
+
+msgid "Assigned Message-ID"
+msgstr "Назначенный Message-ID"
+
+msgid "Assigned staff member"
+msgstr "Ответственный"
+
+msgid "Attempt #%d"
+msgstr "Попытка №%d"
+
+msgid "Attempt ID"
+msgstr "Идентификатор попытки"
+
+msgid "Attempt started, no result received"
+msgstr "Попытка начата, результат не получен"
+
+msgid "Automatic publication rules"
+msgstr "Правила автоматических публикаций"
+
+msgid "Available bot commands:"
+msgstr "Доступные команды бота:"
+
+msgid "Awaiting reply"
+msgstr "Ожидает ответа"
+
+msgid "Back to commands"
+msgstr "Назад к командам"
+
+msgid "Back to forms"
+msgstr "Назад к формам"
+
+msgid "Bot command not found."
+msgstr "Команда бота не найдена."
+
+msgid "Bot command or responder deleted."
+msgstr "Команда или автоответ удалены."
+
+msgid "Bot command type is invalid."
+msgstr "Указан недопустимый тип команды бота."
+
+msgid "Bot commands"
+msgstr "Команды бота"
+
+msgid "Bot commands and replies"
+msgstr "Команды бота и ответы"
+
+msgid "Built-in command"
+msgstr "Встроенная команда"
+
+msgid "Bulk actions"
+msgstr "Действия с выбранными"
+
+msgid "Button label"
+msgstr "Текст кнопки"
+
+msgid "Cancel"
+msgstr "Отменить"
+
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgid "Category"
+msgstr "Рубрика"
+
+msgid "Changes saved."
+msgstr "Изменения сохранены."
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Channel / recipient"
+msgstr "Канал / получатель"
+
+msgid "Channels"
+msgstr "Каналы"
+
+msgid "Check the command name or phrase, its translation, and the reply type before saving."
+msgstr "Перед сохранением проверьте имя команды или фразу, их перевод и тип ответа."
+
+msgid "Check the original channel, source post and active rule before retrying."
+msgstr "Перед повтором проверьте исходный канал, запись и действующее правило."
+
+msgid "Check the remote account and confirm that no post was published before retrying."
+msgstr "Перед повтором проверьте аккаунт и подтвердите, что запись не была опубликована."
+
+msgid "Check the remote account before retrying"
+msgstr "Перед повтором проверьте аккаунт сервиса"
+
+msgid "Check the required fields and text length."
+msgstr "Проверьте обязательные поля и длину текста."
+
+msgid "Check the token, identifiers and API settings. The connection was not saved."
+msgstr "Проверьте токен, идентификаторы и настройки API. Подключение не сохранено."
+
+msgid "Choose a JPEG image"
+msgstr "Выбрать изображение JPEG"
+
+msgid "Choose a channel. If scheduling failed, check WordPress Cron."
+msgstr "Выберите канал. Если очередь не создана, проверьте работу WordPress Cron."
+
+msgid "Choose a future reminder date and time."
+msgstr "Укажите будущую дату и время напоминания."
+
+msgid "Choose a staff member who can view and reply to messages."
+msgstr "Выберите сотрудника, который может просматривать обращения и отвечать на них."
+
+msgid "Choose a valid reminder date."
+msgstr "Укажите правильную дату напоминания."
+
+msgid "Choose an action for the selected messages."
+msgstr "Выберите действие для отмеченных обращений."
+
+msgid "Choose an action:"
+msgstr "Выберите действие:"
+
+msgid "Choose an existing category."
+msgstr "Выберите существующую рубрику."
+
+msgid "Choose message language"
+msgstr "Выбрать язык сообщений"
+
+msgid "Choose the language for messages:"
+msgstr "Выберите язык рассылки:"
+
+msgid "Church calendar data is not available right now."
+msgstr "Данные церковного календаря сейчас недоступны."
+
+msgid "Closed"
+msgstr "Закрыто"
+
+msgid "Command or phrase"
+msgstr "Команда или фраза"
+
+msgid "Command saved and the Telegram command menu was updated."
+msgstr "Команда сохранена, меню команд Telegram обновлено."
+
+msgid "Command saved, but Telegram could not update its command menu. Check the connection and try again."
+msgstr "Команда сохранена, но Telegram не удалось обновить меню команд. Проверьте подключение и повторите попытку."
+
+msgid "Command saved. Connect Telegram to publish its command menu."
+msgstr "Команда сохранена. Подключите Telegram, чтобы добавить её в меню команд."
+
+msgid "Command settings"
+msgstr "Настройки команды"
+
+msgid "Command type"
+msgstr "Тип команды"
+
+msgid "Command word without the slash"
+msgstr "Текст команды без косой черты"
+
+msgid "Commemorations of the day"
+msgstr "Память дня"
+
+msgid "Compatible alias for the same form shortcode. Existing pages can keep using it."
+msgstr "Совместимое имя того же шорткода формы. Его можно оставить на существующих страницах."
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "Completed with issues"
+msgstr "Завершено с проблемами"
+
+msgid "Configure and enable each selected channel first."
+msgstr "Сначала настройте и включите каждый выбранный канал."
+
+msgid "Configure channel"
+msgstr "Настроить канал"
+
+msgid "Configure the connection and explicitly enable sending."
+msgstr "Заполните подключение и явно включите отправки."
+
+msgid "Confirm deletion."
+msgstr "Подтвердите удаление."
+
+msgid "Confirm permanent deletion"
+msgstr "Подтверждаю безвозвратное удаление"
+
+msgid "Confirm permanent deletion."
+msgstr "Подтвердите безвозвратное удаление."
+
+msgid "Connect / check Telegram bot webhook"
+msgstr "Подключить / проверить вебхук Telegram-бота"
+
+msgid "Connect Hub"
+msgstr "Коммуникации"
+
+msgid "Contact us"
+msgstr "Напишите нам"
+
+msgid "Conversation / note"
+msgstr "Переписка / заметка"
+
+msgid "Correct the connection first."
+msgstr "Сначала исправьте подключение."
+
+msgid "Could not save the publication rule."
+msgstr "Не удалось сохранить правило публикации."
+
+msgid "Could not schedule publication."
+msgstr "Не удалось поставить публикацию в очередь."
+
+msgid "Could not schedule publication. Check WordPress Cron."
+msgstr "Не удалось запланировать публикацию. Проверьте WordPress Cron."
+
+msgid "Custom question subject"
+msgstr "Своя тема сообщения"
+
+msgid "Date (for a one-time reminder)"
+msgstr "Дата (для разового напоминания)"
+
+msgid "Date received"
+msgstr "Дата получения"
+
+msgid "Day (for weekly messages)"
+msgstr "День недели (для еженедельных сообщений)"
+
+msgid "Deactivate Parish Social to use Connect Hub. Your saved data will be retained."
+msgstr "Для работы Connect Hub отключите Parish Social. Сохранённые данные останутся доступны."
+
+msgid "Default form"
+msgstr "Форма по умолчанию"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete application secret"
+msgstr "Удалить секрет приложения"
+
+msgid "Delete saved reCAPTCHA secret key"
+msgstr "Удалить сохранённый секретный ключ reCAPTCHA"
+
+msgid "Delete selected"
+msgstr "Удалить выбранные"
+
+msgid "Delete this command or responder?"
+msgstr "Удалить эту команду или автоответ?"
+
+msgid "Delete token"
+msgstr "Удалить токен"
+
+msgid "Deleted messages: %d."
+msgstr "Удалено сообщений: %d."
+
+msgid "Describe your question…"
+msgstr "Введите сообщение…"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Description in the Telegram command menu"
+msgstr "Описание в меню команд Telegram"
+
+msgid "Detailed setup: where to click and find the required details"
+msgstr "Подробная инструкция: куда нажать и где найти нужные данные"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Each form has its own topics, text, recipient and enabled state. Channel credentials are configured in their respective sections."
+msgstr "У каждой формы свои темы, тексты, получатель уведомлений и состояние приёма сообщений. Подключения каналов настраиваются в соответствующих разделах."
+
+msgid "Each form sends contact messages to its own chat; replies are recorded under the selected staff member. The bot token and webhook are shared. Enable Telegram in Settings, and enable complete-message replies there if staff need to answer in Telegram."
+msgstr "Каждая форма отправляет обращения в свой чат; ответы сохраняются от имени выбранного сотрудника. Токен бота и вебхук общие. Включите Telegram в настройках, а для ответов сотрудника из Telegram также включите отправку полных обращений."
+
+msgid "Each form’s Telegram Chat ID determines which responsible person receives the contact message. Use Reply on the bot’s message: the site saves the reply and sends a formatted email to the visitor. Internal notes are not transmitted. Public posts and schedule broadcasts do not use these form Chat IDs."
+msgstr "Telegram Chat ID каждой формы определяет, кто получит обращение. Ответьте кнопкой Reply на сообщение бота: сайт сохранит ответ и отправит посетителю письмо. Внутренние заметки не передаются. Публичные публикации и сообщения о расписании не используют эти Chat ID."
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Edit bot command"
+msgstr "Редактирование команды бота"
+
+msgid "Edit each command on its own WordPress screen. Available languages come from WPML; translations are entered separately for each active site language."
+msgstr "Каждая команда редактируется на отдельной странице WordPress. Список языков берётся из WPML; переводы вводятся для каждого активного языка сайта."
+
+msgid "Edit form"
+msgstr "Редактировать форму"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Email delivery attempts"
+msgstr "Попытки отправки письма"
+
+msgid "Email prepared"
+msgstr "Письмо подготовлено"
+
+msgid "Email reply"
+msgstr "Ответ по электронной почте"
+
+msgid "Enable Telegram broadcasts or complete-message form replies before connecting the bot."
+msgstr "Перед подключением бота включите рассылку подписчикам или ответы на полные сообщения из форм."
+
+msgid "Enable Telegram broadcasts or configure complete-message replies with a permitted staff member."
+msgstr "Включите рассылку Telegram или настройте ответы на полные сообщения и выберите сотрудника с нужными правами."
+
+msgid "Enable Telegram subscriber broadcasts before selecting Telegram."
+msgstr "Перед выбором Telegram включите рассылки подписчикам."
+
+msgid "Enable Telegram subscriber broadcasts on the Telegram settings tab before selecting it for publications."
+msgstr "Перед выбором Telegram для публикаций включите рассылку подписчикам во вкладке настроек Telegram."
+
+msgid "Enable automatic sending for this rule"
+msgstr "Включить автоматическую отправку по этому правилу"
+
+msgid "Enable bot subscriptions and broadcasts to people who pressed Start"
+msgstr "Включить подписку на бота и рассылку тем, кто нажал Start"
+
+msgid "Enable contact notifications and select a staff member with reply permissions."
+msgstr "Включите уведомления о новых обращениях и выберите сотрудника с правом ответа."
+
+msgid "Enable sending and notifications about new messages."
+msgstr "Включите отправки и уведомления о новых обращениях."
+
+msgid "Enable this command"
+msgstr "Включить эту команду"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enter a form name."
+msgstr "Укажите название формы."
+
+msgid "Enter a message of up to 900 characters and a valid schedule."
+msgstr "Введите текст до 900 символов и укажите правильное расписание."
+
+msgid "Enter a positive numeric Telegram Chat ID for this form."
+msgstr "Введите положительный числовой Telegram Chat ID для этой формы."
+
+msgid "Enter a public HTTP or HTTPS link."
+msgstr "Укажите общедоступную ссылку HTTP или HTTPS."
+
+msgid "Enter a reply of an allowed length."
+msgstr "Введите ответ допустимой длины."
+
+msgid "Enter a rule name and choose at least one channel."
+msgstr "Введите название правила и выберите хотя бы один канал."
+
+msgid "Enter a valid notification email."
+msgstr "Укажите корректную почту для уведомлений."
+
+msgid "Enter the bot token. The connection was not saved."
+msgstr "Введите токен бота. Подключение не сохранено."
+
+msgid "Enter your name"
+msgstr "Введите ваше имя"
+
+msgid "Enter your own subject."
+msgstr "Введите свою тему вопроса."
+
+msgid "Enter your question subject"
+msgstr "Введите тему сообщения"
+
+msgid "Error code"
+msgstr "Код ошибки"
+
+msgid "Every day"
+msgstr "Ежедневно"
+
+msgid "Every week"
+msgstr "Еженедельно"
+
+msgid "Exact text phrase"
+msgstr "Точная текстовая фраза"
+
+
+msgid "Exception code"
+msgstr "Код исключения"
+
+msgid "Exception type"
+msgstr "Тип исключения"
+
+msgid "Facebook"
+msgstr "Facebook"
+
+msgid "Facebook Page ID"
+msgstr "Идентификатор страницы Facebook"
+
+msgid "Failed"
+msgstr "Ошибка"
+
+msgid "Fields marked with an asterisk are required."
+msgstr "Поля со звёздочкой обязательны для заполнения."
+
+msgid "Fill in all fields and enter a valid email address."
+msgstr "Заполните все поля и укажите корректный адрес электронной почты."
+
+msgid "Enter a message for each active WPML language. Subscribers without a matching translation are skipped and counted in the delivery status."
+msgstr "Введите текст для каждого активного языка WPML. Подписчики без соответствующего перевода будут пропущены и учтены в статусе рассылки."
+
+msgid "Enter Telegram reminder text for every active WPML language before enabling this rule."
+msgstr "Перед включением правила введите текст напоминания для каждого активного языка WPML."
+
+msgid "Filter"
+msgstr "Фильтровать"
+
+msgid "Finished (UTC)"
+msgstr "Окончание (UTC)"
+
+msgid "First page"
+msgstr "Первая страница"
+
+msgid "For Instagram, each new post must have a public HTTPS JPEG featured image."
+msgstr "Для Instagram у каждой новой записи должна быть миниатюра JPEG, доступная по открытой ссылке HTTPS."
+
+msgid "For another subject, enter your own title in the field below."
+msgstr "Для другой темы укажите своё название в поле ниже."
+
+msgid "Form"
+msgstr "Форма"
+
+msgid "Form could not be saved."
+msgstr "Не удалось сохранить форму."
+
+msgid "Form name"
+msgstr "Название формы"
+
+msgid "Form not found."
+msgstr "Форма не найдена."
+
+msgid "Form saved."
+msgstr "Форма сохранена."
+
+msgid "Form title"
+msgstr "Заголовок формы"
+
+msgid "Formatted text (Telegram HTML)"
+msgstr "Форматированный текст (HTML Telegram)"
+
+msgid "Forms"
+msgstr "Формы"
+
+msgid "Full schedule"
+msgstr "Полное расписание"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Georg-Kloster Connect Hub"
+msgstr "Georg-Kloster — Коммуникации"
+
+msgid "German"
+msgstr "Немецкий"
+
+msgid "Google Privacy Policy"
+msgstr "Политика конфиденциальности Google"
+
+msgid "Google Terms of Service"
+msgstr "Условия использования Google"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA — защита от спама"
+
+msgid "Google reCAPTCHA v3 — spam protection"
+msgstr "Google reCAPTCHA v3 — защита от спама"
+
+msgid "HTTP response: %d"
+msgstr "Ответ HTTP: %d"
+
+msgid "I checked the account: no post was published"
+msgstr "Я проверил аккаунт: запись не опубликована"
+
+msgid "I confirm permanent deletion of the message and conversation"
+msgstr "Подтверждаю полное удаление обращения и переписки"
+
+msgid "I consent to processing my data to receive a reply to this message."
+msgstr "Согласен на обработку данных для ответа на обращение."
+
+msgid "Image (required for Instagram; public HTTPS JPEG)"
+msgstr "Изображение (обязательно для Instagram; JPEG с открытым доступом по HTTPS)"
+
+msgid "Image from Telegram"
+msgstr "Изображение из Telegram"
+
+msgid "In progress"
+msgstr "В работе"
+
+msgid "Incoming message"
+msgstr "Обращение"
+
+msgid "Incoming messages"
+msgstr "Обращения"
+
+msgid "Incoming messages are disabled."
+msgstr "Приём обращений отключён."
+
+msgid "Independent forms, messages and publications across communication channels."
+msgstr "Независимые формы, сообщения и публикации в каналах связи."
+
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Instagram account ID"
+msgstr "Идентификатор аккаунта Instagram"
+
+msgid "Instagram requires a public HTTPS JPEG from the media library."
+msgstr "Для Instagram выберите JPEG из медиатеки, доступный по открытой ссылке HTTPS."
+
+msgid "Instagram requires a public JPEG featured image."
+msgstr "Для Instagram нужна общедоступная миниатюра записи в формате JPEG."
+
+msgid "Insufficient permissions to reply."
+msgstr "Недостаточно прав для ответа."
+
+msgid "Insufficient permissions."
+msgstr "Недостаточно прав."
+
+msgid "Internal note"
+msgstr "Внутренняя заметка"
+
+msgid "Internal note (do not send to the visitor)"
+msgstr "Внутренняя заметка (не отправлять посетителю)"
+
+msgid "Introduction"
+msgstr "Вступительный текст"
+
+msgid "Invalid field."
+msgstr "Некорректное поле."
+
+msgid "Invalid publication action."
+msgstr "Некорректное действие с публикацией."
+
+msgid "Invalid publication rule."
+msgstr "Неверное правило публикации."
+
+msgid "Invalid reply."
+msgstr "Некорректный ответ."
+
+msgid "Invalid status."
+msgstr "Некорректный статус."
+
+msgid "Keep closed messages for days"
+msgstr "Хранить закрытые сообщения, дней"
+
+msgid "Kind"
+msgstr "Тип"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Leave this field empty"
+msgstr "Оставьте поле пустым"
+
+msgid "Link (optional)"
+msgstr "Ссылка (необязательно)"
+
+msgid "Mail transport"
+msgstr "Почтовый транспорт"
+
+msgid "Manage bot commands and replies"
+msgstr "Управление командами бота и ответами"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Message #%1$d · reply #%2$d · attempt %3$d"
+msgstr "Обращение #%1$d · ответ #%2$d · попытка %3$d"
+
+msgid "Message date"
+msgstr "Дата"
+
+msgid "Message delivery log"
+msgstr "Журнал отправки сообщений"
+
+msgid "Message log"
+msgstr "Журнал"
+
+msgid "Message not found."
+msgstr "Обращение не найдено."
+
+msgid "Message or reminder text for other selected channels"
+msgstr "Текст сообщения или напоминания для других выбранных каналов"
+
+msgid "Message status"
+msgstr "Статус"
+
+msgid "Message subject"
+msgstr "Тема"
+
+msgid "Message text"
+msgstr "Текст обращения"
+
+msgid "Messages"
+msgstr "Сообщения"
+
+msgid "Messages and replies in Telegram"
+msgstr "Обращения и ответы в Telegram"
+
+msgid "Messages could not be deleted. Please try again."
+msgstr "Не удалось удалить обращения. Попробуйте ещё раз."
+
+msgid "Minimum reCAPTCHA score (0.1–0.9)"
+msgstr "Минимальная оценка reCAPTCHA (0,1–0,9)"
+
+msgid "Needs attention"
+msgstr "Требует внимания"
+
+msgid "New"
+msgstr "Новое"
+
+msgid "New WordPress posts"
+msgstr "Новые записи WordPress"
+
+msgid "New contact message"
+msgstr "Новое сообщение"
+
+msgid "New incoming message"
+msgstr "Новое обращение"
+
+msgid "New message. Open the private parish dashboard."
+msgstr "Новое обращение. Откройте закрытый раздел прихода."
+
+msgid "News post"
+msgstr "Новостная запись"
+
+msgid "Next"
+msgstr "Следующая"
+
+msgid "Next:"
+msgstr "Следующая отправка:"
+
+msgid "No additional commands or responders yet."
+msgstr "Дополнительных команд и автоответов пока нет."
+
+msgid "No broadcasts have been sent yet."
+msgstr "Рассылок пока не было."
+
+msgid "No forms found."
+msgstr "Формы не найдены."
+
+msgid "No messages match the selected filters."
+msgstr "По выбранным фильтрам обращений не найдено."
+
+msgid "No messages yet."
+msgstr "Обращений пока нет."
+
+msgid "No outgoing messages match these filters."
+msgstr "Нет исходящих сообщений, соответствующих фильтрам."
+
+msgid "No rules yet. Add a rule below; automatic sending is off by default."
+msgstr "Правил пока нет. Добавьте правило ниже; по умолчанию автоматическая отправка выключена."
+
+msgid "No scheduled delivery"
+msgstr "Запланированной отправки нет"
+
+msgid "No services are scheduled for this period."
+msgstr "Запланированных богослужений нет."
+
+msgid "No subscribers at send time"
+msgstr "На момент отправки подписчиков не было"
+
+msgid "Not queued. Check the connection, required image and WordPress Cron:"
+msgstr "Не поставлено в очередь. Проверьте подключение, необходимое изображение и WordPress Cron:"
+
+msgid "Not saved"
+msgstr "Не сохранён"
+
+msgid "Not sent"
+msgstr "Не отправлено"
+
+msgid "Notification email"
+msgstr "Почта для уведомлений"
+
+msgid "Notify about new messages"
+msgstr "Уведомлять о новых обращениях"
+
+msgid "Notify subscribers about changes to the published schedule"
+msgstr "Сообщать подписчикам об изменениях опубликованного расписания"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OK group ID"
+msgstr "Идентификатор группы OK"
+
+msgid "Once"
+msgstr "Один раз"
+
+msgid "Open the bot menu"
+msgstr "Открыть меню бота"
+
+msgid "Optional title, intro and submit parameters override only the displayed heading, introduction and button label. They do not change saved form settings, topics or recipients."
+msgstr "Необязательные параметры title, intro и submit меняют только отображаемые заголовок, вступление и подпись кнопки. Сохранённые настройки, темы и получатели формы не меняются."
+
+msgid "Other subject"
+msgstr "Другая тема"
+
+msgid "Outgoing delivery log"
+msgstr "Журнал исходящих сообщений"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Page or news post to show"
+msgstr "Страница или новостная запись для показа"
+
+msgid "Parish messages"
+msgstr "Обращения «Прихода»"
+
+msgid "Parish schedule"
+msgstr "Расписание прихода"
+
+msgid "Passed to the mail system. Inbox delivery is not confirmed."
+msgstr "Передано почтовой системе. Доставка в ящик не подтверждена."
+
+msgid "Paused"
+msgstr "Приостановлено"
+
+msgid "Plain text"
+msgstr "Обычный текст"
+
+msgid "Post"
+msgstr "Запись"
+
+msgid "Press /start first to subscribe and use the bot commands."
+msgstr "Сначала нажмите /start, чтобы подписаться и пользоваться командами бота."
+
+msgid "Previous"
+msgstr "Предыдущая"
+
+msgid "Privacy policy"
+msgstr "Политика конфиденциальности"
+
+msgid "Private numeric Telegram Chat ID (leave empty to disable Telegram notifications for this form)"
+msgstr "Числовой Chat ID личного чата в Telegram (оставьте пустым, чтобы отключить уведомления для этой формы)"
+
+msgid "Processing"
+msgstr "Обрабатывается"
+
+msgid "Protect public forms from automated submissions. Enter the site key and secret key from your reCAPTCHA v3 registration. The secret is never displayed after saving."
+msgstr "Защищает открытые формы от автоматических отправок. Введите ключ сайта и секретный ключ из регистрации reCAPTCHA v3. Секретный ключ не отображается после сохранения."
+
+msgid "Public Telegram bot and subscriber broadcasts"
+msgstr "Публичный Telegram-бот и рассылка подписчикам"
+
+msgid "Publication history"
+msgstr "История публикаций"
+
+msgid "Publication is busy. Try again shortly."
+msgstr "Публикация сейчас обрабатывается. Повторите позже."
+
+msgid "Publication or reminder"
+msgstr "Публикация или напоминание"
+
+msgid "Publication submitted. Delivery status appears below."
+msgstr "Публикация отправлена. Состояние отправки появится ниже."
+
+msgid "Publication rule removed. History was retained."
+msgstr "Правило удалено. История сохранена."
+
+msgid "Publication rule saved."
+msgstr "Правило публикации сохранено."
+
+msgid "Publication updated."
+msgstr "Публикация обновлена."
+
+msgid "Publications"
+msgstr "Публикации"
+
+msgid "Question subject"
+msgstr "Тема сообщения"
+
+msgid "Queued"
+msgstr "В очереди"
+
+msgid "Recent broadcast status"
+msgstr "Последние рассылки и их статус"
+
+msgid "Recipients"
+msgstr "Получатели"
+
+msgid "Remove image"
+msgstr "Убрать изображение"
+
+msgid "Remove rule"
+msgstr "Удалить правило"
+
+msgid "Remove subscriber"
+msgstr "Удалить подписчика"
+
+msgid "Repeat"
+msgstr "Повторение"
+
+msgid "Reply or note"
+msgstr "Ответ или заметка"
+
+msgid "Reply text"
+msgstr "Текст ответа"
+
+msgid "Reply text and translations"
+msgstr "Текст ответа и переводы"
+
+msgid "Reply to message:"
+msgstr "Ответ на обращение:"
+
+msgid "Reply to your message"
+msgstr "Ответ на ваше обращение"
+
+msgid "Reply type"
+msgstr "Тип ответа"
+
+msgid "When hidden from Telegram command lists, /start and /stop still work when entered directly so subscribers can manage their subscription."
+msgstr "Если скрыть /start и /stop из списка команд Telegram, они всё равно будут работать при ручном вводе, чтобы подписчики могли управлять подпиской."
+
+msgid "Reset filter"
+msgstr "Сбросить фильтр"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Result uncertain"
+msgstr "Результат неясен"
+
+msgid "Result uncertain; check the destination account."
+msgstr "Результат неясен; проверьте аккаунт получателя."
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Retry failed recipients"
+msgstr "Повторить отправку не получившим сообщение"
+
+msgid "Retry the last delivery after correcting the settings"
+msgstr "Повторить последнюю отправку после исправления настроек"
+
+msgid "Retry this reply after correcting the mail configuration"
+msgstr "Повторить этот ответ после исправления почты"
+
+msgid "Rule"
+msgstr "Правило"
+
+msgid "Rule name"
+msgstr "Название правила"
+
+msgid "Rule not found or rule limit reached."
+msgstr "Правило не найдено или достигнут предел количества правил."
+
+msgid "Rule paused: its owner no longer has publication and settings permissions."
+msgstr "Отправка приостановлена: у владельца правила больше нет прав публикации и изменения настроек."
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "SMTP code"
+msgstr "Код SMTP"
+
+msgid "SMTP response: %d"
+msgstr "Ответ SMTP: %d"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save Telegram replies on behalf of this staff member (empty uses the shared staff setting)"
+msgstr "Сохранять ответы Telegram от имени этого сотрудника (пустое поле использует общего сотрудника из настроек)"
+
+msgid "Save and send reply"
+msgstr "Сохранить и отправить ответ"
+
+msgid "Save command"
+msgstr "Сохранить команду"
+
+msgid "Save replies on behalf of this staff member"
+msgstr "От имени какого сотрудника сохранять ответы"
+
+msgid "Save rule"
+msgstr "Сохранить правило"
+
+msgid "Save settings first, then connect the bot. This one webhook receives both bot commands (/start, /stop, /today and /week) and replies to form messages. Connecting it moves this bot’s incoming-message webhook to this site; the previous application will stop receiving messages."
+msgstr "Сначала сохраните настройки, затем подключите бота. Один вебхук принимает и команды бота (/start, /stop, /today, /week), и ответы на обращения из форм. При подключении входящий вебхук бота переключается на этот сайт; прежнее приложение перестанет получать сообщения."
+
+msgid "Save the connection first."
+msgstr "Сначала сохраните подключение."
+
+msgid "Saved; enter a new key only to replace it"
+msgstr "Сохранён; введите новый ключ, только если хотите заменить его"
+
+msgid "Schedule and status"
+msgstr "Расписание и состояние"
+
+msgid "Schedule for this week"
+msgstr "Расписание на эту неделю"
+
+msgid "Schedule for today"
+msgstr "Расписание на сегодня"
+
+msgid "Schedule period"
+msgstr "Период расписания"
+
+msgid "Schedule updated:"
+msgstr "Изменено расписание:"
+
+msgid "Scheduled messages and reminders"
+msgstr "Запланированные сообщения и напоминания"
+
+msgid "Select a form"
+msgstr "Выберите форму"
+
+msgid "Select a published WordPress post."
+msgstr "Выберите опубликованную запись WordPress."
+
+msgid "Select a published item"
+msgstr "Выберите опубликованную страницу или запись"
+
+msgid "Select a published item that matches the selected reply type."
+msgstr "Выберите опубликованный материал, соответствующий выбранному типу ответа."
+
+msgid "Select a staff member"
+msgstr "Выберите сотрудника"
+
+msgid "Select a staff member with permission to view and reply to messages."
+msgstr "Выберите сотрудника с правами просмотра и ответа на обращения."
+
+msgid "Select a subject"
+msgstr "Выберите тему"
+
+msgid "Select all messages"
+msgstr "Выбрать все обращения"
+
+msgid "Select at least one message to delete."
+msgstr "Выберите хотя бы одно обращение для удаления."
+
+msgid "Select message: %s"
+msgstr "Выбрать обращение: %s"
+
+msgid "Send complete messages and receive replies in each form’s private chat"
+msgstr "Отправлять полные обращения в личный чат каждой формы и принимать ответы"
+
+msgid "Send message"
+msgstr "Отправить обращение"
+
+msgid "Send subscribers a daily schedule digest"
+msgstr "Отправлять подписчикам ежедневную сводку расписания"
+
+msgid "Send the complete message to Telegram"
+msgstr "Отправить полное обращение в Telegram"
+
+msgid "Send the title, excerpt and link when a post is first published, including scheduled WordPress posts. Existing posts and later edits are not sent."
+msgstr "Отправлять заголовок, анонс и ссылку при первой публикации записи, в том числе отложенной в WordPress. Существующие записи и последующие правки не отправляются."
+
+msgid "Send this published post to the service"
+msgstr "Отправить эту опубликованную запись в сервис"
+
+msgid "Send to channels"
+msgstr "Отправлять в каналы"
+
+msgid "Sender"
+msgstr "Отправитель"
+
+msgid "Sender name"
+msgstr "Имя"
+
+msgid "Sending"
+msgstr "Отправляется"
+
+msgid "Sending error"
+msgstr "Ошибка отправки"
+
+msgid "Sent"
+msgstr "Отправлено"
+
+msgid "Service message ID"
+msgstr "ID сообщения в сервисе"
+
+msgid "Services"
+msgstr "Богослужения"
+
+msgid "Services and commemorations of the day"
+msgstr "Богослужения и память дня"
+
+msgid "Services this week"
+msgstr "Богослужения на этой неделе"
+
+msgid "Set what to send, when and to which channels. Channel connections alone do not enable automatic publications."
+msgstr "Настройте, что отправлять, когда и в какие каналы. Само подключение канала не включает автоматические публикации."
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings are complete; a successful live delivery has not been confirmed yet."
+msgstr "Настройки заполнены; успешная живая отправка ещё не подтверждена."
+
+msgid "Settings changed during the check. Reconnect the bot webhook."
+msgstr "Во время проверки настройки изменились. Подключите вебхук бота заново."
+
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+msgid "Settings sections"
+msgstr "Разделы настроек"
+
+msgid "Shared staff member from Telegram settings"
+msgstr "Общий сотрудник из настроек Telegram"
+
+msgid "Shortcode"
+msgstr "Шорткод"
+
+msgid "Shortcodes and blocks"
+msgstr "Шорткоды и блоки"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Show bot commands"
+msgstr "Показать команды бота"
+
+msgid "Show more details"
+msgstr "Показать подробности"
+
+msgid "Show sent content"
+msgstr "Показать отправленный текст"
+
+msgid "Show the selected form. Replace 123 with its ID; id=\"0\" or an omitted id uses the default form."
+msgstr "Вывод выбранной формы. Замените 123 её идентификатором; id=\"0\" или отсутствие id означает форму по умолчанию."
+
+msgid "Slash command"
+msgstr "Команда Telegram"
+
+msgid "Some changes could not be applied. Check permissions and fields."
+msgstr "Не удалось применить все изменения. Проверьте права и поля."
+
+msgid "Source message #%d"
+msgstr "Исходное обращение №%d"
+
+msgid "Stages:"
+msgstr "Этапы:"
+
+msgid "Started"
+msgstr "Начало"
+
+msgid "Started (UTC)"
+msgstr "Начало (UTC)"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Subscribe to monastery news"
+msgstr "Подписаться на новости монастыря"
+
+msgid "Subscribed"
+msgstr "Подписан"
+
+msgid "Subscribers can use /today, /week and /lang. Daily digests include the parish services and the calendar day’s main commemorations when the connected calendar is available."
+msgstr "Подписчики могут использовать команды /today, /week и /lang. Ежедневная сводка содержит богослужения и основные памятования дня из подключённого календаря, если он доступен."
+
+msgid "Suggested topics (one per line)"
+msgstr "Темы сообщений (по одной в строке)"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Telegram HTML"
+msgstr "HTML-разметка Telegram"
+
+msgid "Telegram bot"
+msgstr "Телеграм-бот"
+
+msgid "Telegram bot subscribers"
+msgstr "Подписчики Telegram-бота"
+
+msgid "Telegram bot subscribers and delivery status"
+msgstr "Подписчики Telegram-бота и статус рассылок"
+
+msgid "Telegram chat and responsible person for this form"
+msgstr "Чат Telegram и ответственный за эту форму"
+
+msgid "Telegram command"
+msgstr "Команда Telegram"
+
+msgid "Telegram did not confirm incoming replies."
+msgstr "Telegram не подтвердил приём ответов."
+
+msgid "Telegram did not confirm the bot identity."
+msgstr "Telegram не подтвердил имя бота."
+
+msgid "Telegram did not confirm the connection. Check the bot token and service availability."
+msgstr "Telegram не подтвердил подключение. Проверьте токен бота и доступность сервиса."
+
+msgid "Telegram sending is disabled or the connection is incomplete. Retry after correcting the settings."
+msgstr "Отправка Telegram отключена или соединение настроено не полностью. Исправьте настройки и повторите отправку."
+
+msgid "Some recipients still need attention. Retry them here; deliveries are not scheduled in the background."
+msgstr "Некоторые получатели требуют внимания. Повторите отправку здесь; сообщения не ставятся в фоновую очередь."
+
+msgid "Telegram text by subscriber language"
+msgstr "Текст для Telegram на языке подписчика"
+
+msgid "Text"
+msgstr "Текст"
+
+
+msgid "The Telegram subscription service is currently disabled. Please try again later."
+msgstr "Подписка на новости сейчас отключена. Попробуйте позже."
+
+msgid "The assigned staff member does not have the required permissions."
+msgstr "Ответственный не имеет необходимых прав."
+
+msgid "The bot sends the translated title, a short excerpt and a link to the selected item."
+msgstr "Бот отправит перевод заголовка, краткий отрывок и ссылку на выбранный материал."
+
+msgid "The bot token format is invalid. Copy the token from BotFather. The connection was not saved."
+msgstr "Токен бота имеет неверный формат. Скопируйте токен из BotFather. Подключение не сохранено."
+
+msgid "The email was handled by a WordPress interceptor; the actual transport was not recorded."
+msgstr "Письмо обработано перехватчиком WordPress; фактический транспорт не зафиксирован."
+
+msgid "The image was not sent. Photos and static stickers up to 4 MB are supported. Videos and animated stickers are not supported."
+msgstr "Изображение не отправлено. Поддерживаются фотографии и статические стикеры до 4 МБ. Видео и анимированные стикеры не поддерживаются."
+
+msgid "The job is unavailable or the recipient has changed. Create a new publication."
+msgstr "Задача недоступна или получатель изменился. Создайте новую публикацию."
+
+msgid "The last delivery failed. HTTP code:"
+msgstr "Последняя отправка завершилась ошибкой. Код HTTP:"
+
+msgid "The last delivery was accepted by the service."
+msgstr "Последняя отправка принята сервисом."
+
+msgid "The message language has been saved."
+msgstr "Язык рассылки сохранён."
+
+msgid "The old global Chat ID is not used for form routing. News and schedule announcements are sent to active bot subscribers; each form uses only its own responsible person’s Chat ID. A person must open the bot and press Start first. /stop removes the subscription."
+msgstr "Старый общий Chat ID не используется для маршрутизации обращений. Новости и сообщения о расписании отправляются активным подписчикам бота; у каждой формы свой Chat ID ответственного. Чтобы подписаться, нужно открыть бота и нажать Start. Команда /stop отменяет подписку."
+
+msgid "The remote API did not confirm publication. Check permissions, credentials and account limits."
+msgstr "API сервиса не подтвердил публикацию. Проверьте права, данные подключения и ограничения аккаунта."
+
+msgid "The reply was not saved."
+msgstr "Ответ не сохранён."
+
+msgid "The security check could not be completed. Please try again."
+msgstr "Не удалось выполнить проверку безопасности. Попробуйте ещё раз."
+
+msgid "The service schedule has changed"
+msgstr "Изменилось расписание богослужения"
+
+msgid "The shared bot webhook is connected."
+msgstr "Общий вебхук бота подключён."
+
+msgid "The shared bot webhook is connected. Subscriber commands and enabled form replies are being received here."
+msgstr "Общий вебхук бота подключён. Здесь принимаются команды подписчиков и ответы на обращения из включённых форм."
+
+msgid "The shared bot webhook is not connected yet. Press the button after saving the bot settings."
+msgstr "Общий вебхук бота пока не подключён. Сохраните настройки бота и нажмите кнопку подключения."
+
+msgid "The technical log is kept for 30 days. Transport acceptance does not confirm inbox delivery."
+msgstr "Технический журнал хранится 30 дней. Принятие письма транспортом не подтверждает доставку в ящик."
+
+msgid "There are no active subscribers."
+msgstr "Активных подписчиков нет."
+
+msgid "There are no messages on this page."
+msgstr "На этой странице обращений нет."
+
+msgid "There is no technical log for this reply. Past delivery attempts cannot be reconstructed retroactively."
+msgstr "Для этого ответа технический журнал отсутствует. Старые отправки не восстанавливаются задним числом."
+
+msgid "This is the Meta Graph API version used in request URLs, not a key or plugin version. Copy a supported version from Graph API Explorer, for example vNN.N."
+msgstr "Это версия Meta Graph API, используемая в адресах запросов, а не ключ и не версия плагина. Скопируйте поддерживаемую версию из Graph API Explorer, например vNN.N."
+
+msgid "This is the VK API method version, not a token. Copy it from the method documentation, for example 5.199, without a v prefix."
+msgstr "Это версия API VK, а не токен. Скопируйте её из документации метода, например 5.199, без префикса v."
+
+msgid "This page or news item is no longer available."
+msgstr "Эта страница или новостная запись больше недоступна."
+
+msgid "This publication cannot be changed."
+msgstr "Состояние этой публикации не допускает изменение."
+
+msgid "This reply cannot be resent."
+msgstr "Ответ недоступен для повторной отправки."
+
+msgid "This site uses Google reCAPTCHA v3 to assess whether public form submissions are automated. Google receives browser interaction data and the reCAPTCHA response token; the server sends the token to Google for verification without forwarding the visitor IP address."
+msgstr "Сайт использует Google reCAPTCHA v3, чтобы определять автоматические отправки публичных форм. Google получает данные о взаимодействии браузера и токен reCAPTCHA; сервер отправляет токен Google для проверки, не передавая IP-адрес посетителя."
+
+msgid "This week"
+msgstr "На этой неделе"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Time (site timezone)"
+msgstr "Время (часовой пояс сайта)"
+
+msgid "Time in the WordPress time zone"
+msgstr "Время в часовом поясе WordPress"
+
+msgid "Timezone:"
+msgstr "Часовой пояс:"
+
+msgid "To find this form’s Chat ID, the responsible person opens your bot and presses Start, then opens"
+msgstr "Чтобы узнать Chat ID этой формы, ответственный открывает бота и нажимает Start, а затем открывает"
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Today’s services and commemorations"
+msgstr "Службы и память дня"
+
+msgid "Token (leave empty to keep the existing token)"
+msgstr "Токен (оставьте пустым, чтобы сохранить прежний)"
+
+msgid "Total messages: %d"
+msgstr "Всего обращений: %d"
+
+msgid "Transport"
+msgstr "Транспорт"
+
+msgid "Transport prepared"
+msgstr "Транспорт подготовлен"
+
+msgid "Try again later."
+msgstr "Попробуйте позже."
+
+msgid "Unassigned"
+msgstr "Не назначен"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Unsubscribe from messages"
+msgstr "Отписаться от рассылки"
+
+msgid "Untranslated phrase"
+msgstr "Фраза не переведена"
+
+msgid "Use a VK token with wall publication permission. Enter a negative community ID to publish as the community, or a positive user ID. Enter the API version from your application, for example 5.199."
+msgstr "Используйте пользовательский токен VK с правом публикации на стене. Для сообщества укажите отрицательный идентификатор, для пользователя — положительный. Версию API возьмите из настроек приложения, например 5.199."
+
+msgid "Use a professional Instagram account linked to a Facebook Page and a token with instagram_basic and instagram_content_publish permissions. A public HTTPS JPEG featured image is required. The container is processed in the background before publication."
+msgstr "Используйте профессиональный аккаунт Instagram, связанный со страницей Facebook, и токен с правами instagram_basic и instagram_content_publish. Нужна общедоступная миниатюра JPEG по HTTPS. Изображение обрабатывается в фоне перед публикацией."
+
+msgid "Use a short English command word, for example prayer. Telegram displays it as /prayer."
+msgstr "Используйте короткое английское слово для команды, например prayer. Telegram покажет её как /prayer."
+
+msgid "Use an OK application with GROUP_CONTENT permission, an access token, application public key and application secret. Only publication to the configured group is enabled."
+msgstr "Используйте приложение OK с правом GROUP_CONTENT, токен доступа, публичный и секретный ключи приложения. Публикации отправляются только в указанную группу."
+
+msgid "Use this image"
+msgstr "Использовать изображение"
+
+msgid "VK"
+msgstr "VK"
+
+msgid "VK community ID (include the minus sign)"
+msgstr "ID сообщества VK (укажите со знаком минус)"
+
+msgid "Visit the website"
+msgstr "Перейти на сайт"
+
+msgid "What should the bot send?"
+msgstr "Что должен отправлять бот?"
+
+msgid "What to send"
+msgstr "Что отправлять"
+
+msgid "WordPress Cron runs on site visits or the server scheduler. Late runs send once, without repeating every missed interval. Editing or pausing a rule cancels its pending deliveries."
+msgstr "WordPress Cron запускается при посещениях сайта или серверным планировщиком. При задержке выполняется одна отправка без повторения всех пропущенных интервалов. Изменение или приостановка правила отменяет ожидающие отправки."
+
+msgid "WordPress could not schedule this delivery. Retry it or check that WordPress Cron is running."
+msgstr "WordPress не смог запланировать отправку. Повторите попытку или проверьте работу WordPress Cron."
+
+msgid "WordPress news post"
+msgstr "Новостная запись WordPress"
+
+msgid "WordPress page"
+msgstr "Страница WordPress"
+
+msgid "You are subscribed to monastery news and announcements. New posts and schedule updates will appear here. Use /menu to open bot commands; press /stop to unsubscribe."
+msgstr "Вы подписались на новости и объявления монастыря. Здесь будут появляться новые публикации и изменения расписания. Введите /menu, чтобы открыть команды бота, или /stop, чтобы отписаться."
+
+msgid "You can reply to a bot message multiple times: each reply is saved separately and immediately passed to PHP mail. Captioned photos and static stickers are included in the email. Visitor replies by email are not received automatically yet."
+msgstr "Можно ответить несколько раз на сообщение бота: каждый ответ сохраняется отдельно и сразу передаётся PHP-почте. Фото с подписью и статический стикер вставляются в письмо. Ответы посетителя по электронной почте пока автоматически не принимаются."
+
+msgid "You have unsubscribed. The bot will no longer send you broadcasts. Press /start to subscribe again."
+msgstr "Вы отписаны. Бот больше не будет присылать вам рассылки. Чтобы подписаться снова, нажмите /start."
+
+msgid "Your email"
+msgstr "Ваша электронная почта"
+
+msgid "Your message"
+msgstr "Ваше обращение"
+
+msgid "Your message could not be saved. Try again later."
+msgstr "Обращение не сохранено. Попробуйте позже."
+
+msgid "Your message has been received. A reply will be sent by email."
+msgstr "Обращение принято. Ответ придёт по электронной почте."
+
+msgid "Your message was not sent. Check the fields or try again later."
+msgstr "Обращение не отправлено. Проверьте поля или повторите позже."
+
+msgid "Your name"
+msgstr "Ваше имя"
+
+msgid "and copies their numeric ID. They must start your bot first or it cannot message them. Enter a separate private Chat ID for each form. Groups and public channels do not support private replies. Find the bot token and connection instructions under"
+msgstr "и копирует свой числовой ID. Сначала нужно запустить вашего бота, иначе он не сможет отправлять сообщения. У каждой формы должен быть свой Chat ID личного чата. Группы и публичные каналы не поддерживают личные ответы. Токен и инструкция подключения находятся в разделе"
+
+msgid "create a bot with"
+msgstr "создайте бота через"
+
+msgid "failed"
+msgstr "ошибка"
+
+msgid "reCAPTCHA is configured. Both keys are saved; the secret key is hidden."
+msgstr "reCAPTCHA настроена. Оба ключа сохранены; секретный ключ скрыт."
+
+msgid "reCAPTCHA is not configured. Enter both keys and save settings."
+msgstr "reCAPTCHA не настроена. Введите оба ключа и сохраните настройки."
+
+msgid "reCAPTCHA secret key (leave empty to keep the saved key)"
+msgstr "Секретный ключ reCAPTCHA (оставьте поле пустым, чтобы сохранить текущий ключ)"
+
+msgid "reCAPTCHA setup is incomplete. Both keys are required."
+msgstr "Настройка reCAPTCHA не завершена. Необходимо указать оба ключа."
+
+msgid "reCAPTCHA site key"
+msgstr "Ключ сайта reCAPTCHA"
+
+msgid "sent"
+msgstr "отправлено"
+
+msgid "skipped"
+msgstr "пропущено"
+
+msgid "Choose images or videos"
+msgstr "Выбрать изображения или видео"
+
+msgid "Images and videos"
+msgstr "Изображения и видео"
+
+msgid "Only JPEG or PNG images and MP4 videos can be sent."
+msgstr "Можно отправлять только изображения JPEG или PNG и видео MP4."
+
+msgid "Photo"
+msgstr "Фото"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Select images and videos"
+msgstr "Выберите изображения и видео"
+
+msgid "Select up to 10 JPEG or PNG photos and MP4 videos from the Media Library. Telegram fetches them from their public URLs; URL limits are 5 MB per photo and 20 MB per video."
+msgstr "Выберите в медиатеке до 10 фотографий JPEG или PNG и видео MP4. Telegram загрузит файлы по их общедоступным ссылкам: до 5 МБ на фотографию и до 20 МБ на видео."
+
+msgid "These language options follow the active languages configured in WPML. Use the WordPress visual editor for Telegram formatting; unsupported HTML is removed, and lists are converted to bullet lines. The {schedule} code inserts the generated schedule into a reply."
+msgstr "Языковые поля соответствуют активным языкам WPML. Используйте визуальный редактор WordPress для форматирования Telegram; неподдерживаемый HTML удаляется, а списки превращаются в строки с маркерами. Код {schedule} вставляет расписание в ответ."
+
+msgid "Use selected media"
+msgstr "Использовать выбранные медиафайлы"
+
+msgid "You can select up to 10 media files."
+msgstr "Можно выбрать не более 10 медиафайлов."
+
+msgid "Video"
+msgstr "Видео"
+
+msgid "Icon of the day"
+msgstr "Икона дня"
+
+msgid "Services later this week"
+msgstr "Богослужения до конца недели"
+
+msgid "No service is scheduled for today."
+msgstr "Сегодня богослужений нет."
+
+msgid "Read the news"
+msgstr "Читать новость"
+
+msgid "A reply can have up to 10 buttons."
+msgstr "В одном ответе можно добавить до 10 кнопок."
+
+msgid "Add a button"
+msgstr "Добавить кнопку"
+
+msgid "A command button returns its configured answer in the subscriber’s selected language. A website link opens the URL directly in Telegram. A Mini App button needs an HTTPS URL and opens the app inside Telegram in private chats."
+msgstr "Кнопка команды показывает настроенный ответ на выбранном подписчиком языке. Ссылка на сайт сразу открывается в Telegram. Для кнопки Mini App нужен HTTPS-адрес; приложение откроется внутри Telegram в личном чате."
+
+msgid "Command or reply"
+msgstr "Команда или ответ"
+
+msgid "Menu button"
+msgstr "Кнопка меню"
+
+msgid "Menu buttons for this reply"
+msgstr "Кнопки меню для этого ответа"
+
+msgid "Open a bot command or reply"
+msgstr "Открыть команду или ответ бота"
+
+msgid "Open a website link"
+msgstr "Открыть ссылку на сайт"
+
+msgid "Remove button"
+msgstr "Удалить кнопку"
+
+msgid "Select a command or reply"
+msgstr "Выберите команду или ответ"
+
+msgid "Text reply"
+msgstr "Текстовый автоответ"
+
+msgid "When pressed"
+msgstr "При нажатии"
+
+msgid "Open a Mini App inside Telegram"
+msgstr "Открыть Mini App в Telegram"
+
+msgid "Website URL or Mini App HTTPS URL"
+msgstr "Адрес сайта или HTTPS-адрес Mini App"
+
+msgid "Add buttons below this reply. Each button can run another bot command or reply, open a website link, or launch a Mini App inside Telegram. Mini App buttons require an HTTPS URL and work in private chats. Enter labels in the active WPML languages. Telegram displays up to 10 buttons, two per row."
+msgstr "Добавьте кнопки под этим ответом. Кнопка может вызвать другую команду или ответ бота, открыть ссылку на сайт или запустить Mini App в Telegram. Для Mini App нужен HTTPS-адрес; кнопка работает только в личном чате. Укажите подписи для активных языков WPML. Telegram показывает до 10 кнопок, по две в ряду."
+
+msgid "Facebook Page connected. Its Page token was saved."
+msgstr "Страница Facebook подключена. Токен страницы сохранён."
+
+msgid "Check the Meta App ID, App Secret and Facebook Page ID, then try again."
+msgstr "Проверьте ID и секрет приложения Meta и ID страницы Facebook, затем повторите."
+
+msgid "Facebook authorization was cancelled or expired. Start the connection again."
+msgstr "Подключение Facebook отменено или его время истекло. Начните подключение заново."
+
+msgid "Meta could not complete authorization. Check the app settings and try again."
+msgstr "Meta не завершила авторизацию. Проверьте настройки приложения и повторите."
+
+msgid "Meta did not return a token for this Page. Check its ID and the permissions granted to the app."
+msgstr "Meta не вернула токен этой страницы. Проверьте её ID и права приложения."
+
+msgid "Meta did not confirm a long-lived Page token. Check the app and Page permissions, then connect again."
+msgstr "Meta не подтвердила длительный токен страницы. Проверьте права приложения и страницы, затем подключите снова."
+
+msgid "Connect Facebook Page"
+msgstr "Подключить страницу Facebook"
+
+msgid "Sign in to Facebook to obtain a long-lived Page token. Meta may require app review and can revoke access later."
+msgstr "Войдите в Facebook, чтобы получить длительный токен страницы. Meta может потребовать проверку приложения или позднее отозвать доступ."
+
+msgid "In Facebook Login settings, add this exact OAuth redirect URL:"
+msgstr "В настройках входа Facebook добавьте этот точный адрес перенаправления OAuth:"
+
+msgid "Meta App ID"
+msgstr "ID приложения Meta"
+
+msgid "Meta App Secret"
+msgstr "Секрет приложения Meta"
+
+msgid "Connect with Facebook"
+msgstr "Подключить через Facebook"
+
+msgid "Facebook connection requires HTTPS for the WordPress admin."
+msgstr "Для подключения Facebook в панели WordPress требуется HTTPS."
+
+msgid "Meta for Developers"
+msgstr "Meta для разработчиков"
+
+msgid "Open your app. Under App settings → Basic, find the App ID and App Secret."
+msgstr "Откройте своё приложение. В разделе App settings → Basic найдите App ID и App Secret."
+
+msgid "In Facebook Login → Settings, add this address to Valid OAuth Redirect URIs:"
+msgstr "В Facebook Login → Settings добавьте этот адрес в Valid OAuth Redirect URIs:"
+
+msgid "Enter the Page ID and app details below, then connect and approve access in Facebook."
+msgstr "Укажите ниже ID страницы и данные приложения, затем подключитесь и разрешите доступ в Facebook."
+
+msgid "Meta may require app review and can revoke access later."
+msgstr "Meta может потребовать проверку приложения и впоследствии отозвать доступ."
+
+msgid "Use a Page token manually"
+msgstr "Ввести токен страницы вручную"
+
+msgid "Instagram is still processing the image. Retry this publication later."
+msgstr "Instagram ещё обрабатывает изображение. Повторите публикацию позже."
+
+msgid "Select at least one channel and try again."
+msgstr "Выберите хотя бы один канал и повторите попытку."
+
+msgid "Subscriber"
+msgstr "Подписчик"
+
+msgid "Search"
+msgstr "Найти"
+
+msgid "None"
+msgstr "Не выбрано"
+
+msgid "All languages"
+msgstr "Все языки"
+
+msgid "Refresh profile"
+msgstr "Обновить профиль"
+
+msgid "Remove this subscriber?"
+msgstr "Удалить этого подписчика?"
+
+msgid "Search subscribers"
+msgstr "Поиск подписчиков"
+
+msgid "Message sent to Telegram."
+msgstr "Сообщение отправлено в Telegram."
+
+msgid "The message could not be sent. Check the subscriber and Telegram settings, then try again."
+msgstr "Не удалось отправить сообщение. Проверьте подписчика и настройки Telegram, затем повторите попытку."
+
+msgid "Select image"
+msgstr "Выбрать изображение"
+
+msgid "Use image"
+msgstr "Использовать изображение"
+
+msgid "Choose a JPEG or PNG image."
+msgstr "Выберите изображение JPEG или PNG."
+
+msgid "No results found."
+msgstr "Ничего не найдено."
+
+msgid "Search failed. Please try again."
+msgstr "Поиск не удался. Повторите попытку."
+
+msgid "Find a post or page"
+msgstr "Найти запись или страницу"
+
+msgid "Attach a post or page"
+msgstr "Прикрепить запись или страницу"
+
+msgid "The image was sent, but the text could not be sent. Check the conversation before trying again."
+msgstr "Изображение отправлено, но текст отправить не удалось. Проверьте переписку перед повторной попыткой."
+
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+msgid "Orthodox calendar"
+msgstr "Православный календарь"
+
+msgid "Daily calendar summary"
+msgstr "Ежедневная сводка календаря"
+
+msgid "Services today"
+msgstr "Богослужения сегодня"
+
+msgid "Scripture readings of the day"
+msgstr "Библейские чтения дня"
+
+msgid "Choose calendar content and a valid recurring schedule."
+msgstr "Выберите содержимое календаря и корректное повторяющееся расписание."
+
+msgid "Instagram needs a calendar item with an icon."
+msgstr "Для Instagram нужен пункт календаря с иконой."
+
+msgid "The content is taken automatically from the connected Bible Desktop calendar and the parish schedule at the moment of publication."
+msgstr "Содержимое автоматически берётся из подключённого календаря Bible Desktop и расписания прихода в момент публикации."
+
+msgid "Calendar content"
+msgstr "Содержимое календаря"
+
+msgid "The icon is attached for the daily summary and the icon of the day whenever the calendar provides one. Facebook publishes it as a photo; other channels use the format their API supports."
+msgstr "К ежедневной сводке и иконе дня прикрепляется икона, если календарь её предоставляет. Facebook публикует её как фотографию; остальные каналы используют формат, поддерживаемый их API."
